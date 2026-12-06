@@ -1,6 +1,8 @@
 # spbdd
 A BDD-based C++ library for set operations on multi-qubit Pauli operators
 
+![SPBDD at a glance: building sets, set algebra, circuits and codes, with an example that finds a hook error in one unflagged syndrome round of the [[5,1,3]] code](assets/overview.png)
+
 ## Usage
 
 ### 1. Clone & build
